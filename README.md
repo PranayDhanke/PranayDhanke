@@ -10,7 +10,7 @@ I enjoy building scalable applications, event-driven architectures, and real-tim
 ## 🚀 Tech Stack
 
 ### Languages
-```
+```text
 - Go
 - JavaScript
 - TypeScript
@@ -18,7 +18,7 @@ I enjoy building scalable applications, event-driven architectures, and real-tim
 - Python
 ```
 ### Backend
-```
+```text
 - Node.js
 - Express.js
 - Gin
@@ -30,11 +30,15 @@ I enjoy building scalable applications, event-driven architectures, and real-tim
 - MongoDB
 ```
 ### Frontend
-```
+```text
 - Next.js
 - React.js
 - Tailwind CSS
 - shadcn/ui
+- Redux
+- Tanstack Query
+- React Hook Forms
+- Zod
 ```
 ### DevOps & Tools
 ```
